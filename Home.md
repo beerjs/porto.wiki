@@ -1,4 +1,4 @@
-# BeerJS Porto wiki!
+# <img src="https://github.com/beerjs/porto/raw/master/assets/beerjs-porto.png?raw=true" height="150" align="center" alt="BeerJS Porto Portugal."> BeerJS Porto wiki!
 
 This page will probably be the only wiki we will ever need, because it has the two things you need to know about BeerJS Porto:
 
@@ -13,4 +13,5 @@ To get notifications on where the future events will be you have to **[Watch](ht
 You can see all the info about past events (and future ones) at [the issues page for beerjs/porto](https://github.com/beerjs/porto/issues?utf8=%E2%9C%93&q=is%3Aissue).
 
 <hr/>
-<img src="https://github.com/beerjs/porto/raw/master/assets/beerjs-porto.png?raw=true" height="150" align="center" alt="BeerJS Porto Portugal.">_See you there!_
+
+_See you there!_
