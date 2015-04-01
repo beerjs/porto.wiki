@@ -1,6 +1,6 @@
 # BeerJS Porto wiki!
 
-This page will probably be the only wiki we will ever need. Because it has the two things you need to know:
+This page will probably be the only wiki we will ever need, because it has the two things you need to know about BeerJS Porto:
 
 ## When
 
