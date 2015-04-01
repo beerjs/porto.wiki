@@ -1,1 +1,0 @@
-<img src="https://github.com/beerjs/porto/raw/master/assets/beerjs-porto.png?raw=true" height="150" align="center" alt="Edited original logo from the beerjs assets.">
