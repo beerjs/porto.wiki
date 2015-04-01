@@ -1,6 +1,10 @@
 # <img src="https://github.com/beerjs/porto/raw/master/assets/beerjs-porto.png?raw=true" height="150" align="center" alt="BeerJS Porto Portugal."> BeerJS Porto wiki!
 
-This page will probably be the only wiki we will ever need, because it has the two things you need to know about BeerJS Porto:
+This page will probably be the only wiki we will ever need, because it has the three things you need to know about BeerJS Porto:
+
+## What
+
+Well **beer** and **JavaScript** of course!
 
 ## When
 
