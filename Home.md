@@ -8,7 +8,7 @@ It has been decided that the BeerJS meetings at Porto will take place on **The f
 
 ## Where
 
-To get notifications on where will the future events will be **[Watch](https://github.com/beerjs/porto/subscription)** and **[Star](https://github.com/beerjs/porto)** us.
+To get notifications on where the future events will be you have to **[Watch](https://github.com/beerjs/porto/subscription)** and **[Star](https://github.com/beerjs/porto)** this repository. You will start getting inbox notifications after that.
 
 You can see all the info about past events (and future ones) at [the issues page for beerjs/porto](https://github.com/beerjs/porto/issues?utf8=%E2%9C%93&q=is%3Aissue).
 
