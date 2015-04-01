@@ -1,8 +1,8 @@
-# beerJS Porto wiki!
+# BeerJS Porto wiki!
 
 ## When
 
-It has been decided that the beerjs meetings at Porto will take place on **The first Tuesday of every month**.
+It has been decided that the BeerJS meetings at Porto will take place on **The first Tuesday of every month**.
 
 ## Where
 
