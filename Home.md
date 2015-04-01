@@ -12,4 +12,4 @@ You can see all the info about past events and future ones at [the issues page f
 
 <hr/>
 
-__See you there!__
+_See you there!_
