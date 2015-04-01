@@ -1,5 +1,7 @@
 # BeerJS Porto wiki!
 
+This page will probably be the only wiki we will ever need. Because it has the two things you need to know:
+
 ## When
 
 It has been decided that the BeerJS meetings at Porto will take place on **The first Tuesday of every month**.
