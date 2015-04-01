@@ -13,3 +13,4 @@ You can see all the info about past events and future ones at [the issues page f
 <hr/>
 
 _See you there!_
+<img src="https://github.com/beerjs/porto/raw/master/assets/beerjs-porto.png?raw=true" height="150" align="center" alt="BeerJS Porto Portugal.">
