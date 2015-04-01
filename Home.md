@@ -2,10 +2,14 @@
 
 ## When
 
-It has been decided that the beerjs meetings at Porto will take place on the first Tuesday of every month. To get notifications on where **[Watch](https://github.com/beerjs/porto/subscription)** us:
+It has been decided that the beerjs meetings at Porto will take place on the first Tuesday of every month.
 
-<iframe src="https://ghbtns.com/github-btn.html?user=pachanka&repo=beerjs/porto&type=watch&count=none&size=large&v=2" frameborder="0" scrolling="0" width="160px" height="30px"></iframe>
+## Where
 
-And **Star** us:
+To get notifications on where **[Watch](https://github.com/beerjs/porto/subscription)** and **[Star](https://github.com/beerjs/porto)** us.
 
-<iframe src="https://ghbtns.com/github-btn.html?user=pachanka&repo=beerjs&type=star&count=none&size=large" frameborder="0" scrolling="0" width="160px" height="30px"></iframe>
+You can see all the info about past events and future ones at [the issues page for beerjs/porto](https://github.com/beerjs/porto/issues?utf8=%E2%9C%93&q=is%3Aissue).
+
+<hr/>
+
+__See you there!__
